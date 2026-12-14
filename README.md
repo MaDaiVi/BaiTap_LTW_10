@@ -1,4 +1,4 @@
-# LTW_BT_09 – Spring Boot Web Application with JWT Authentication
+# LTW_BT_10 – Spring Boot Web Application with JWT Authentication
 
 ## 1. Công nghệ sử dụng
 
